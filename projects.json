@@ -1,0 +1,334 @@
+[
+  {
+    "id": 1,
+    "name": "Customer Portal Redesign",
+    "team": "Frontend",
+    "owner": "Aarav Sharma",
+    "priority": "High",
+    "dueDate": "2026-12-15",
+    "updatedAt": "2026-11-25",
+    "tasks": [
+      {
+        "id": "t1",
+        "title": "Audit existing screens",
+        "status": "Done",
+        "assignee": "Aarav Sharma"
+      },
+      {
+        "id": "t2",
+        "title": "Build responsive layout",
+        "status": "Done",
+        "assignee": "Aarav Sharma"
+      },
+      {
+        "id": "t3",
+        "title": "Implement account dashboard",
+        "status": "In progress",
+        "assignee": "Aarav Sharma"
+      },
+      {
+        "id": "t4",
+        "title": "Accessibility review",
+        "status": "To do",
+        "assignee": "Priya Nair"
+      }
+    ],
+    "milestones": [
+      {
+        "title": "Design sign-off",
+        "date": "2026-11-10",
+        "done": true
+      },
+      {
+        "title": "Beta release",
+        "date": "2026-12-05",
+        "done": false
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Mobile App Accessibility Audit",
+    "team": "Design",
+    "owner": "Meera Iyer",
+    "priority": "Critical",
+    "dueDate": "2026-11-24",
+    "updatedAt": "2026-11-22",
+    "tasks": [
+      {
+        "id": "t1",
+        "title": "Run automated scans",
+        "status": "Done",
+        "assignee": "Daniel Osei"
+      },
+      {
+        "id": "t2",
+        "title": "Fix colour contrast issues",
+        "status": "In progress",
+        "assignee": "Meera Iyer"
+      },
+      {
+        "id": "t3",
+        "title": "Publish audit report",
+        "status": "To do",
+        "assignee": "Meera Iyer"
+      }
+    ],
+    "milestones": [
+      {
+        "title": "Audit scope agreed",
+        "date": "2026-11-05",
+        "done": true
+      },
+      {
+        "title": "Final report",
+        "date": "2026-11-24",
+        "done": false
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "API Performance Optimization",
+    "team": "Backend",
+    "owner": "Rohan Patel",
+    "priority": "High",
+    "dueDate": "2026-11-20",
+    "updatedAt": "2026-11-19",
+    "tasks": [
+      {
+        "id": "t1",
+        "title": "Profile slow endpoints",
+        "status": "Done",
+        "assignee": "Rohan Patel"
+      },
+      {
+        "id": "t2",
+        "title": "Add response caching",
+        "status": "Done",
+        "assignee": "Rohan Patel"
+      }
+    ],
+    "milestones": [
+      {
+        "title": "Release",
+        "date": "2026-11-20",
+        "done": true
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Automated Testing Pipeline",
+    "team": "Quality Assurance",
+    "owner": "Daniel Osei",
+    "priority": "Medium",
+    "dueDate": "2026-12-22",
+    "updatedAt": "2026-11-26",
+    "tasks": [
+      {
+        "id": "t1",
+        "title": "Set up CI workflow",
+        "status": "Done",
+        "assignee": "Ana Silva"
+      },
+      {
+        "id": "t2",
+        "title": "Add regression suite",
+        "status": "Done",
+        "assignee": "Daniel Osei"
+      },
+      {
+        "id": "t3",
+        "title": "Document test strategy",
+        "status": "To do",
+        "assignee": "Daniel Osei"
+      }
+    ],
+    "milestones": [
+      {
+        "title": "CI running",
+        "date": "2026-11-15",
+        "done": true
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Marketing Campaign Dashboard",
+    "team": "Marketing",
+    "owner": "Liam Carter",
+    "priority": "Low",
+    "dueDate": "2027-01-10",
+    "updatedAt": "2026-11-18",
+    "tasks": [
+      {
+        "id": "t1",
+        "title": "Define campaign metrics",
+        "status": "In progress",
+        "assignee": "Liam Carter"
+      },
+      {
+        "id": "t2",
+        "title": "Plan launch announcement",
+        "status": "To do",
+        "assignee": "Liam Carter"
+      }
+    ],
+    "milestones": []
+  },
+  {
+    "id": 6,
+    "name": "Cloud Infrastructure Migration",
+    "team": "DevOps",
+    "owner": "Ana Silva",
+    "priority": "Critical",
+    "dueDate": "2026-11-20",
+    "updatedAt": "2026-11-24",
+    "tasks": [
+      {
+        "id": "t1",
+        "title": "Create staging environment",
+        "status": "Done",
+        "assignee": "Ana Silva"
+      },
+      {
+        "id": "t2",
+        "title": "Configure monitoring",
+        "status": "In progress",
+        "assignee": "Ana Silva"
+      },
+      {
+        "id": "t3",
+        "title": "Switch production traffic",
+        "status": "To do",
+        "assignee": "Ana Silva"
+      }
+    ],
+    "milestones": [
+      {
+        "title": "Staging ready",
+        "date": "2026-11-08",
+        "done": true
+      },
+      {
+        "title": "Production cut-over",
+        "date": "2026-11-20",
+        "done": false
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Design System Documentation",
+    "team": "Design",
+    "owner": "Priya Nair",
+    "priority": "Medium",
+    "dueDate": "2026-11-05",
+    "updatedAt": "2026-11-04",
+    "tasks": [
+      {
+        "id": "t1",
+        "title": "Document colour tokens",
+        "status": "Done",
+        "assignee": "Priya Nair"
+      },
+      {
+        "id": "t2",
+        "title": "Publish guidelines site",
+        "status": "Done",
+        "assignee": "Priya Nair"
+      }
+    ],
+    "milestones": [
+      {
+        "title": "Documentation published",
+        "date": "2026-11-05",
+        "done": true
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "A very long internal project name created to test responsive layout wrapping and accessible table behaviour across smaller screens",
+    "team": "Frontend",
+    "owner": "Aarav Sharma",
+    "priority": "Medium",
+    "dueDate": "2027-02-01",
+    "updatedAt": "2026-11-10",
+    "tasks": [],
+    "milestones": []
+  },
+  {
+    "id": 9,
+    "name": "Security Review and Dependency Updates",
+    "team": "Backend",
+    "owner": "Rohan Patel",
+    "priority": "High",
+    "dueDate": "2026-12-01",
+    "updatedAt": "2026-11-26",
+    "tasks": [
+      {
+        "id": "t1",
+        "title": "Scan dependencies",
+        "status": "Done",
+        "assignee": "Rohan Patel"
+      },
+      {
+        "id": "t2",
+        "title": "Upgrade vulnerable packages",
+        "status": "In progress",
+        "assignee": "Aarav Sharma"
+      },
+      {
+        "id": "t3",
+        "title": "Review authentication flow",
+        "status": "To do",
+        "assignee": "Rohan Patel"
+      }
+    ],
+    "milestones": [
+      {
+        "title": "Scan complete",
+        "date": "2026-11-20",
+        "done": true
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Release Notes Automation",
+    "team": "DevOps",
+    "owner": "Ana Silva",
+    "priority": "Low",
+    "dueDate": "2026-11-27",
+    "updatedAt": "2026-11-26",
+    "tasks": [
+      {
+        "id": "t1",
+        "title": "Define changelog format",
+        "status": "Done",
+        "assignee": "Ana Silva"
+      },
+      {
+        "id": "t2",
+        "title": "Generate notes from commits",
+        "status": "Done",
+        "assignee": "Rohan Patel"
+      },
+      {
+        "id": "t3",
+        "title": "Publish to documentation site",
+        "status": "In progress",
+        "assignee": "Ana Silva"
+      }
+    ],
+    "milestones": [
+      {
+        "title": "Prototype",
+        "date": "2026-11-20",
+        "done": true
+      }
+    ]
+  }
+]

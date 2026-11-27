@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "question": "What is DevTrack?",
+    "answer": "DevTrack is a responsive software development management dashboard for projects, tasks, milestones, and team workload.",
+    "category": "General",
+    "helpfulCount": 24
+  },
+  {
+    "id": 2,
+    "question": "Can I filter and sort projects?",
+    "answer": "Yes. Filter by team, status, or priority, search by project or owner, and sort by name, progress, due date, or priority.",
+    "category": "Projects",
+    "helpfulCount": 31
+  },
+  {
+    "id": 3,
+    "question": "How do I view project details?",
+    "answer": "Select View details to open an accessible dialog with tasks, milestones, owner, and last update.",
+    "category": "Projects",
+    "helpfulCount": 18
+  },
+  {
+    "id": 4,
+    "question": "Does the dashboard work without a local server?",
+    "answer": "Yes. If JSON cannot be loaded, DevTrack uses built-in sample data so the dashboard remains usable.",
+    "category": "Accessibility",
+    "helpfulCount": 27
+  }
+]

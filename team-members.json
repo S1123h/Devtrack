@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "name": "Aarav Sharma",
+    "team": "Frontend",
+    "role": "Frontend Engineer",
+    "status": "Active",
+    "hoursLogged": 142
+  },
+  {
+    "id": 2,
+    "name": "Meera Iyer",
+    "team": "Design",
+    "role": "Product Designer",
+    "status": "Active",
+    "hoursLogged": 118
+  },
+  {
+    "id": 3,
+    "name": "Rohan Patel",
+    "team": "Backend",
+    "role": "Backend Engineer",
+    "status": "Active",
+    "hoursLogged": 156
+  },
+  {
+    "id": 4,
+    "name": "Sara Khan",
+    "team": "Marketing",
+    "role": "Content Strategist",
+    "status": "On leave",
+    "hoursLogged": 64
+  },
+  {
+    "id": 5,
+    "name": "Daniel Osei",
+    "team": "Quality Assurance",
+    "role": "QA Engineer",
+    "status": "Active",
+    "hoursLogged": 131
+  },
+  {
+    "id": 6,
+    "name": "Priya Nair",
+    "team": "Design",
+    "role": "UX Researcher",
+    "status": "Active",
+    "hoursLogged": 97
+  },
+  {
+    "id": 7,
+    "name": "Liam Carter",
+    "team": "Marketing",
+    "role": "Growth Manager",
+    "status": "Active",
+    "hoursLogged": 109
+  },
+  {
+    "id": 8,
+    "name": "Ana Silva",
+    "team": "DevOps",
+    "role": "DevOps Engineer",
+    "status": "Active",
+    "hoursLogged": 150
+  }
+]
